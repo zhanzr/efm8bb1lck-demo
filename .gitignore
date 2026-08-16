@@ -1,0 +1,20 @@
+# Build outputs (SDCC / Keil intermediates)
+build/
+*.ihx
+*.rel
+*.lk
+*.rst
+*.sym
+*.map
+*.mem
+*.asm
+*.lst
+*.obj
+*.abs
+
+# Editor / OS noise
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
